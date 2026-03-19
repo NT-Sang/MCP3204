@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Fri Oct 17 15:45:40 2025
+# Process ID         : 17808
+# Current directory  : C:/Users/CaiWin/Downloads/VHDL/spi_adc_mcp3204.runs/impl_1
+# Command line       : vivado.exe -log top_test_fifo.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_test_fifo.tcl -notrace
+# Log file           : C:/Users/CaiWin/Downloads/VHDL/spi_adc_mcp3204.runs/impl_1/top_test_fifo.vdi
+# Journal file       : C:/Users/CaiWin/Downloads/VHDL/spi_adc_mcp3204.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-NCSNTPP
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Intel(R) Core(TM) i3-8130U CPU @ 2.20GHz
+# CPU Frequency      : 2208 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 12747 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 21337 MB
+# Available Virtual  : 3933 MB
+#-----------------------------------------------------------
+source top_test_fifo.tcl -notrace

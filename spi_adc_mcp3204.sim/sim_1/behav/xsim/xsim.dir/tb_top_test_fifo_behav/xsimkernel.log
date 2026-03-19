@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_top_test_fifo_behav/xsimk.exe -simmode gui -wdb tb_top_test_fifo_behav.wdb -simrunnum 0 -socket 60412
+Design successfully loaded
+Design Loading Memory Usage: 29548 KB (Peak: 29548 KB)
+Design Loading CPU Usage: 1092 ms

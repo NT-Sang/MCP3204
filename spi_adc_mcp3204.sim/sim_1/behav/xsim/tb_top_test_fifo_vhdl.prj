@@ -1,0 +1,12 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../spi_adc_mcp3204.srcs/sources_1/new/adc_fifo_write.vhd" \
+"../../../../spi_adc_mcp3204.srcs/sources_1/new/baud_gen_uart.vhd" \
+"../../../../spi_adc_mcp3204.srcs/sources_1/new/fifo_read.vhd" \
+"../../../../spi_adc_mcp3204.srcs/sources_1/new/spi_adc_cmp2304.vhd" \
+"../../../../spi_adc_mcp3204.srcs/sources_1/new/uart_tx.vhd" \
+"../../../../spi_adc_mcp3204.srcs/sources_1/new/top_test_fifo.vhd" \
+"../../../../spi_adc_mcp3204.srcs/sim_1/new/spi_adc_master_tb.vhd" \
+
+# Do not sort compile order
+nosort
